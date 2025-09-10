@@ -1,0 +1,11 @@
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\bin\Debug\숫자계산.exe.config
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\bin\Debug\숫자계산.exe
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\bin\Debug\숫자계산.pdb
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.csproj.AssemblyReference.cache
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.Form1.resources
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.Properties.Resources.resources
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.csproj.GenerateResource.cache
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.csproj.CoreCompileInputs.cache
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.exe
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.pdb
+C:\Users\khpar\Desktop\C#\숫자계산\숫자계산\obj\Debug\숫자계산.exe.config
